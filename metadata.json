@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Workspace Assistant",
+  "description": "A highly polished, full-stack AI coding and system companion inspired by Jarvis, enabling real-time terminal executions, in-browser file editing, and advanced model support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
